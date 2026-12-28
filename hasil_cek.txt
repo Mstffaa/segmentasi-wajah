@@ -1,0 +1,20 @@
+Sistem: Windows-11-10.0.26300-SP0 | CPU: Intel64 Family 6 Model 140 Stepping 1, GenuineIntel | Python 3.14.3
+numpy 2.5.5
+pillow 13.0.0
+scipy 1.18.1
+pandas 3.1.2
+opencv 5.1.0
+Jumlah citra: 69
+Dice A-B: rata 0.685 median 0.753 KK95 0.640-0.725 >=0,8: 23 >=0,9: 3
+Dice A-C: rata 0.559 median 0.621 KK95 0.491-0.623 >=0,8: 17 >=0,9: 1
+Dice B-C: rata 0.633 median 0.824 KK95 0.546-0.716 >=0,8: 35 >=0,9: 28
+Wilcoxon A-B vs A-C p = 7.54e-04
+Waktu K-Means: 11.3 ± 3.2 ms
+Waktu SAD: 44.4 ± 3.1 ms
+Wilcoxon waktu p = 4.87e-13
+Spearman rho = 0.62, p = 1.0e-08
+varian,jumlah_citra,tp,fp,fn,precision,recall,f1,waktu_ms_rata_rata,waktu_ms_sd
+asli,64,69,0,0,1.0000,1.0000,1.0000,12.35,4.05
+mask_kmeans,63,34,0,34,1.0000,0.5000,0.6667,11.65,3.67
+mask_sad,63,38,0,30,1.0000,0.5588,0.7170,12.32,5.85
+canny,64,0,0,69,0.0000,0.0000,0.0000,11.35,3.47
